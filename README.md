@@ -8,7 +8,7 @@
 
 This collection presents three Construct 3 projects: a 2D game prototype, a calculator, and a stopwatch. Each project uses Construct 3's layouts, objects, and event sheets to connect visual elements with interaction logic.
 
-> **Public portfolio scope:** This repository documents the projects and may include selected previews. It does **not** contain complete Construct 3 project files, all event logic, or the full asset collections.
+> **Public portfolio scope:** This repository contains project descriptions, a structure map, and one simplified event outline. It does **not** contain complete Construct 3 project files, all event logic, or the full asset collections.
 
 ## Files in this public repository
 
@@ -42,7 +42,7 @@ The stopwatch project includes a counter display and controls for stopping and r
 
 ## Source and asset scope
 
-The original `.c3p` files contain project data and visual resources and are not part of this public portfolio version. This description is based on inspection of those packages. Preview images are included only when their ownership and sharing rights are clear.
+The original `.c3p` files contain project data and visual resources and are not part of this public portfolio version. This description is based on inspection of those packages. No original artwork or gameplay export is included.
 
 ## Repository limitation
 
